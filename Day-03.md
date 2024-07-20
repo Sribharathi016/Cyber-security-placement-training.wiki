@@ -40,3 +40,6 @@ $ps
 ![kali-linux-2024 2-virtualbox-amd64  Running  - Oracle VM VirtualBox 18-07-2024 17_30_35](https://github.com/user-attachments/assets/214ffd54-9c36-42a0-9bea-fbc714c39013)
 $ps aux
 ![kali-linux-2024 2-virtualbox-amd64  Running  - Oracle VM VirtualBox 18-07-2024 17_31_10](https://github.com/user-attachments/assets/e4a28f72-1399-4db0-b1f0-60da45e0e321)
+
+$whereis
+![kali-linux-2024 2-virtualbox-amd64  Running  - Oracle VM VirtualBox 18-07-2024 17_32_41](https://github.com/user-attachments/assets/12f11849-a05d-46a5-9a26-85c2be3e296e)
