@@ -1,5 +1,5 @@
-# Day 6 
-## Stimulating a http protocol using cisco packet tracer
+# Day 06 
+## Simulating a http protocol using cisco packet tracer
 
 STEP 1: Add 3 computers and 1 server.
 ![Screenshot (13)](https://github.com/user-attachments/assets/4f3a5185-05a6-4e57-a10f-4a5a1ab11825)
